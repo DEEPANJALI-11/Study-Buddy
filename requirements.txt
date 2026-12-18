@@ -1,0 +1,7 @@
+langchain-ollama
+langchain-chroma
+langchain-text-splitters
+pypdf
+python-docx
+python-pptx
+flask
